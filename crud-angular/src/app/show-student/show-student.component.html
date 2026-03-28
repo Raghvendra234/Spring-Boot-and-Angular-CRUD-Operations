@@ -1,0 +1,20 @@
+<p>show-student works!</p>
+<table>
+    <thead>
+        <tr>
+            <th>Student Id</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Department</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let student of students">
+        <th>{{student.id}}</th>
+        <th>{{student.name}}</th>
+        <th>{{student.age}}</th>
+        <th>{{student.dept}}</th> 
+        <th><button>Delete Student</button></th>   
+        </tr>
+    </tbody>
+</table>
